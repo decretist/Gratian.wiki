@@ -1,7 +1,3 @@
----
-layout: post
-title: Getting Started
----
 PCA subproject
 --------------
 Apply Tukey's HSD to determine whether the clustering of Gratian
