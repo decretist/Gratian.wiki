@@ -5,6 +5,7 @@ Install stylo 0.6.3 (requires R-3.2.3) Done
 
 ### 2 January 2016
 Cancel AWS account Done
+Re-read Bruce W. Frier review of Tony Honoré's _Ulpian_ Done
 
 ### To-do:  
 Merge ~/Tmp0/hand/ into Gratian/samples/hand/ and check in to GitHub  
